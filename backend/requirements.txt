@@ -1,0 +1,15 @@
+Django>=5.0.6
+djangorestframework>=3.15.1
+djangorestframework-simplejwt>=5.3.1
+django-cors-headers>=4.3.1
+psycopg2-binary>=2.9.10
+python-decouple>=3.8
+openai>=1.35.10
+langchain>=0.2.11
+langchain-openai>=0.1.17
+langchain-community>=0.2.10
+faiss-cpu>=1.13.0
+scikit-learn>=1.5.1
+pandas>=2.2.2
+numpy>=1.26.4
+tiktoken>=0.7.0
